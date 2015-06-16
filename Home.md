@@ -6,3 +6,8 @@ Welcome to the Sylvanas wiki!
 1. Ionic App Icon 추가하기
   * /resources/Icon.png 파일 추가
   * sudo ionic resources --icon
+
+1. Ionic App Splash Image 추가하기
+  * /resources/Splash.png 파일 추가
+  * sudo ionic resources --splash
+  * 최대 사이즈 2208x1242
