@@ -11,3 +11,6 @@ Welcome to the Sylvanas wiki!
   * /resources/Splash.png 파일 추가
   * sudo ionic resources --splash
   * 최대 사이즈 2208x1242
+
+1. 남에꺼 포크 안따고 바로 작업하려면
+  * Clone in Desktop 버튼으로 누르면 바로 받아올 수 있음
