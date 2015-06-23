@@ -17,3 +17,7 @@ Welcome to the Sylvanas wiki!
 
 1. Crosswalk (http://blog.ionic.io/crosswalk-comes-to-ionic/)
   * sudo ionic browser add crosswalk
+
+1. Android Release Build 를 위한 Keychine 생성
+  * http://forum.ionicframework.com/t/ionic-toturial-for-building-a-release-apk/15758
+  * 엇,, 이거 왜 빌드파일은 생성되고 RUN이 안되지..
