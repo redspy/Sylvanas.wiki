@@ -14,3 +14,6 @@ Welcome to the Sylvanas wiki!
 
 1. 남에꺼 포크 안따고 바로 작업하려면
   * Clone in Desktop 버튼으로 누르면 바로 받아올 수 있음
+
+1. Crosswalk (http://blog.ionic.io/crosswalk-comes-to-ionic/)
+  * sudo ionic browser add crosswalk
