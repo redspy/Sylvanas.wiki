@@ -23,10 +23,8 @@ Welcome to the Sylvanas wiki!
   * 엇,, 이거 왜 빌드파일은 생성되고 RUN이 안되지..
 
 1. Atom 에서 Key Binding 추가
-```
 '.editor':
   'cmd-alt-l': 'editor:auto-indent'
-```
 
 1. INSTALL_PARSE_FAILED_INCONSISTENT_CERTIFICATES
   * 현재 Device에 설치되어 있는 앱과 충돌나서 발생하는 문제, 삭제후 재실행
