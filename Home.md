@@ -28,3 +28,7 @@ Welcome to the Sylvanas wiki!
 
 1. INSTALL_PARSE_FAILED_INCONSISTENT_CERTIFICATES
   * 현재 Device에 설치되어 있는 앱과 충돌나서 발생하는 문제, 삭제후 재실행
+
+1. xCode Archive 할때 Uncategorized Error 나는것
+  * 이거 ios 빌드할 때 폴더 권한이 자꾸 없어져서 그런거임
+  * $ sudo chown -R userid .
