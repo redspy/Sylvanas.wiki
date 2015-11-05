@@ -32,3 +32,7 @@ Welcome to the Sylvanas wiki!
 1. xCode Archive 할때 Uncategorized Error 나는것
   * 이거 ios 빌드할 때 폴더 권한이 자꾸 없어져서 그런거임
   * $ sudo chown -R userid .
+
+1. ipa파일 배포할 수 있는 사이트
+  * Xcode->Product->Archive->Export
+  * http://www.diawi.com/
